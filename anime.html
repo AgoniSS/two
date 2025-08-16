@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精选动画作品</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #333333;
+            --secondary-color: #FFFFFF;
+            --accent-color: #9D2932;
+            --light-gray: #F5F5F5;
+            --dark-gray: #666666;
+        }
+
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .anime-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .anime-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-primary-color">知识分享</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent-color transition-colors duration-300">主页</a>
+                <a href="movies.html" class="hover:text-accent-color transition-colors duration-300">电影</a>
+                <a href="anime.html" class="text-accent-color font-medium">动画</a>
+                <a href="documentaries.html" class="hover:text-accent-color transition-colors duration-300">纪录片</a>
+                <a href="tv_shows.html" class="hover:text-accent-color transition-colors duration-300">电视剧</a>
+            </div>
+            <button class="md:hidden text-primary-color">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主标题 -->
+    <header class="container mx-auto px-4 py-12 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">精选动画作品</h1>
+        <p class="text-lg text-dark-gray max-w-2xl mx-auto">收录了各种风格和类型的优秀动画作品</p>
+    </header>
+
+    <!-- 动画列表 -->
+    <section class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            <!-- 动画 1 -->
+            <div class="anime-card bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="https://via.placeholder.com/300x450?text=小城日常" alt="小城日常" class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-1">小城日常</h3>
+                    <p class="text-sm text-dark-gray mb-3">Everyday in the Small Town (2020)</p>
+                    <div class="flex items-center text-sm text-dark-gray mb-2">
+                        <span class="mr-4"><i class="fa fa-user mr-1"></i> 未知</span>
+                        <span><i class="fa fa-star mr-1 text-yellow-500"></i> 8.5</span>
+                    </div>
+                    <p class="text-sm text-gray-600 line-clamp-3">一部温馨的日常动画，讲述了小城居民们平凡而美好的生活故事，充满治愈和温暖。</p>
+                </div>
+            </div>
+
+            <!-- 动画 2 -->
+            <div class="anime-card bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="https://via.placeholder.com/300x450?text=千与千寻" alt="千与千寻" class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-1">千与千寻</h3>
+                    <p class="text-sm text-dark-gray mb-3">Spirited Away (2001)</p>
+                    <div class="flex items-center text-sm text-dark-gray mb-2">
+                        <span class="mr-4"><i class="fa fa-user mr-1"></i> 宫崎骏</span>
+                        <span><i class="fa fa-star mr-1 text-yellow-500"></i> 9.2</span>
+                    </div>
+                    <p class="text-sm text-gray-600 line-clamp-3">宫崎骏的经典作品，讲述了少女千寻在神灵世界的冒险故事，充满想象力和深刻的隐喻。</p>
+                </div>
+            </div>
+
+            <!-- 动画 3 -->
+            <div class="anime-card bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="https://via.placeholder.com/300x450?text=你的名字" alt="你的名字" class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-1">你的名字</h3>
+                    <p class="text-sm text-dark-gray mb-3">Your Name (2016)</p>
+                    <div class="flex items-center text-sm text-dark-gray mb-2">
+                        <span class="mr-4"><i class="fa fa-user mr-1"></i> 新海诚</span>
+                        <span><i class="fa fa-star mr-1 text-yellow-500"></i> 8.4</span>
+                    </div>
+                    <p class="text-sm text-gray-600 line-clamp-3">一部关于身体互换和时空交错的爱情故事，画面精美，情感真挚，打动了无数观众。</p>
+                </div>
+            </div>
+
+            <!-- 动画 4 -->
+            <div class="anime-card bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="https://via.placeholder.com/300x450?text=天气之子" alt="天气之子" class="w-full h-64 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-1">天气之子</h3>
+                    <p class="text-sm text-dark-gray mb-3">Weathering with You (2019)</p>
+                    <div class="flex items-center text-sm text-dark-gray mb-2">
+                        <span class="mr-4"><i class="fa fa-user mr-1"></i> 新海诚</span>
+                        <span><i class="fa fa-star mr-1 text-yellow-500"></i> 7.8</span>
+                    </div>
+                    <p class="text-sm text-gray-600 line-clamp-3">新海诚的又一力作，讲述了能够控制天气的少女阳菜和少年帆高之间的故事。</p>
+                </div>
+            </div>
+
+            <!-- 更多动画占位符 -->
+            <div class="col-span-full text-center py-12">
+                <p class="text-xl text-dark-gray mb-6">更多精彩动画内容正在开发中</p>
+                <button class="bg-accent-color hover:bg-accent-color/90 text-white px-6 py-3 rounded-full transition-colors duration-300">敬请期待</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary-color text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 知识分享博客. 保留所有权利.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-github text-xl"></i></a>
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-twitter text-xl"></i></a>
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的响应式菜单切换
+        document.querySelector('button.md\:hidden').addEventListener('click', function() {
+            const menu = document.querySelector('.hidden.md\:flex');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            menu.classList.toggle('flex-col');
+            menu.classList.toggle('absolute');
+            menu.classList.toggle('top-16');
+            menu.classList.toggle('left-0');
+            menu.classList.toggle('right-0');
+            menu.classList.toggle('bg-white');
+            menu.classList.toggle('shadow-lg');
+            menu.classList.toggle('p-4');
+            menu.classList.toggle('space-y-4');
+            menu.classList.toggle('space-x-6');
+        });
+    </script>
+</body>
+</html>

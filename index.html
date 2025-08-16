@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知识分享博客</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #333333;
+            --secondary-color: #FFFFFF;
+            --accent-color: #9D2932;
+            --light-gray: #F5F5F5;
+            --dark-gray: #666666;
+        }
+
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .content-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-badge {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background-color: var(--accent-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-primary-color">知识分享</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent-color transition-colors duration-300">主页</a>
+                <a href="movies.html" class="hover:text-accent-color transition-colors duration-300">电影</a>
+                <a href="anime.html" class="hover:text-accent-color transition-colors duration-300">动画</a>
+                <a href="documentaries.html" class="hover:text-accent-color transition-colors duration-300">纪录片</a>
+                <a href="tv_shows.html" class="hover:text-accent-color transition-colors duration-300">电视剧</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-primary-color">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主标题 -->
+    <header class="container mx-auto px-4 py-12 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">我的知识分享博客</h1>
+        <p class="text-lg text-dark-gray max-w-2xl mx-auto">记录和分享我看过的各种知识，包括电影、动画、纪录片和电视剧。</p>
+    </header>
+
+    <!-- 内容分类区 -->
+    <section class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- 电影区 -->
+            <a href="movies.html" class="content-card block relative overflow-hidden rounded-lg shadow-lg h-80">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+                <img src="https://via.placeholder.com/600x800?text=心碎往事" alt="心碎往事海报" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                <div class="absolute bottom-0 left-0 p-6 z-20 text-white">
+                    <h3 class="text-2xl font-bold mb-2">电影</h3>
+                    <p class="text-sm opacity-90">世界最有名的100部电影</p>
+                </div>
+                <span class="category-badge z-20">100</span>
+            </a>
+
+            <!-- 动画区 -->
+            <a href="anime.html" class="content-card block relative overflow-hidden rounded-lg shadow-lg h-80">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+                <img src="https://via.placeholder.com/600x800?text=小城日常" alt="小城日常海报" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                <div class="absolute bottom-0 left-0 p-6 z-20 text-white">
+                    <h3 class="text-2xl font-bold mb-2">动画</h3>
+                    <p class="text-sm opacity-90">精选动画作品</p>
+                </div>
+                <span class="category-badge z-20">100</span>
+            </a>
+
+            <!-- 纪录片区 -->
+            <div class="content-card relative overflow-hidden rounded-lg shadow-lg h-80 flex items-center justify-center bg-light-gray">
+                <div class="text-center p-6">
+                    <i class="fa fa-film text-4xl text-dark-gray mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">纪录片</h3>
+                    <p class="text-dark-gray">开发中</p>
+                </div>
+            </div>
+
+            <!-- 电视剧区 -->
+            <div class="content-card relative overflow-hidden rounded-lg shadow-lg h-80 flex items-center justify-center bg-light-gray">
+                <div class="text-center p-6">
+                    <i class="fa fa-television text-4xl text-dark-gray mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">电视剧</h3>
+                    <p class="text-dark-gray">开发中</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary-color text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 知识分享博客. 保留所有权利.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-github text-xl"></i></a>
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-twitter text-xl"></i></a>
+                <a href="#" class="text-white hover:text-accent-color transition-colors duration-300"><i class="fa fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的响应式菜单切换
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.querySelector('.hidden.md\:flex');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            menu.classList.toggle('flex-col');
+            menu.classList.toggle('absolute');
+            menu.classList.toggle('top-16');
+            menu.classList.toggle('left-0');
+            menu.classList.toggle('right-0');
+            menu.classList.toggle('bg-white');
+            menu.classList.toggle('shadow-lg');
+            menu.classList.toggle('p-4');
+            menu.classList.toggle('space-y-4');
+            menu.classList.toggle('space-x-6');
+        });
+    </script>
+</body>
+</html>
